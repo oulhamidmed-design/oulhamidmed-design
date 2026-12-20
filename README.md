@@ -22,12 +22,12 @@ class Mohammed:
     background = "DUT Génie Informatique — EST Meknès"
     focus      = ["LLM locaux & fine-tuning", "RAG & agents", "MLOps / déploiement cloud"]
     location   = "Paris, France 🇫🇷"
-    open_to    = "Opportunités Data / IA sur Paris"
+    open_to    = "Stage dès maintenant · alternance dès janvier 2027 · partout en France"
     languages  = ["Français", "Anglais", "Arabe", "Tamazight"]
 ```
 
-- 🤖 En entreprise : je déploie des **modèles Llama fine-tunés en local** (Ollama + Google Cloud) pour que les données internes ne sortent jamais de l'entreprise.
-- 🔗 Je construis des **assistants RAG agentiques** avec LangChain / LangGraph, monitorés via LangSmith et déployés sur **Kubernetes (GKE)**.
+- 🤖 En entreprise : je déploie des **modèles Llama fine-tunés en local** avec Ollama (Google Cloud sert uniquement à stocker les modèles) : les données internes ne sortent jamais de l'entreprise.
+- 🔗 En projet personnel, je construis des **assistants RAG agentiques** avec LangChain / LangGraph, évalués avec LangSmith et déployés sur **Kubernetes (GKE)**.
 - ⚙️ J'automatise des process métier avec **n8n + LLM + FastAPI**.
 - 📫 Disponible pour échanger : **oulhamid.med@gmail.com**
 
@@ -69,7 +69,6 @@ class Mohammed:
 [![Skills](https://skillicons.dev/icons?i=docker,kubernetes,gcp,aws,githubactions&theme=dark)](https://skillicons.dev)
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
 <img src="https://img.shields.io/badge/Dataiku-2AB1AC?style=flat-square&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
 
 ---
 

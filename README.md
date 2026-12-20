@@ -17,12 +17,12 @@
 
 ```python
 class Mohammed:
-    role       = "Ingénieur IA (alternance)"
+    role       = "Ingénieur IA en alternance chez SDK (2026 – 2028)"
     school     = "HETIC — Bachelor Data & IA / Machine Learning"
     background = "DUT Génie Informatique — EST Meknès"
     focus      = ["LLM locaux & fine-tuning", "RAG & agents", "MLOps / déploiement cloud"]
-    location   = "Paris, France 🇫🇷"
-    open_to    = "Stage dès maintenant · alternance dès janvier 2027 · partout en France"
+    location   = "Antibes (alternance) · Paris (école)"
+    open_to    = "Opportunités Data / IA, partout en France"
     languages  = ["Français", "Anglais", "Arabe", "Tamazight"]
 ```
 

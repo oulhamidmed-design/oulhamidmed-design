@@ -1,46 +1,102 @@
-<div align="center" width="50">
+<div align="center">
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%"/> <br>
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="40%"/><br>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+je+suis+Mohammed+Oulhamid;Ing%C3%A9nieur+IA+en+alternance;LLM+%E2%80%A2+RAG+%E2%80%A2+Agents+%E2%80%A2+MLOps;Python+%7C+LangGraph+%7C+FastAPI+%7C+Kubernetes" alt="Typing SVG" />
 
-### Hi, je suis **Mohammed Oulhamid** 👋
+**Étudiant Bachelor Data & IA – Machine Learning @ HETIC (Paris) · Ingénieur IA en alternance**
 
-🎓 Étudiant en **Bachelor Data & Intelligence Artificielle – Machine Learning** à **HETIC** (Paris)
-🎓 Titulaire d'un **DUT en Génie Informatique** — École Supérieure de Technologie, Meknès
-🔎 **En recherche d'alternance** en Data, Intelligence Artificielle et Machine Learning
-📍 Basé à Paris, France
-
-![Totals Hits](https://komarev.com/ghpvc/?username=oulhamidmed-design&style=flat&color=orange&label=PROFILE+VIEWS)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=Linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=Gmail&logoColor=white)](mailto:YOUR-EMAIL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white)](https://oulhamidmed-design.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-oulhamid-3a3150315/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oulhamid.med@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=oulhamidmed-design&style=for-the-badge&color=7C3AED&label=VUES)
 
 </div>
 
-<hr></hr>
+---
 
-![tools_I_use](https://img.shields.io/badge/-%F0%9F%9A%80%20Tools%20I%20use-orange)
-![Python](https://img.shields.io/badge/Python-FFD43B?style=flat&logo=python&logoColor=darkgreen)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=flat&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![VSCode](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=flat&logo=visual%20studio%20code&logoColor=white)
+## 🧠 À propos
 
 ```python
+class Mohammed:
+    role       = "Ingénieur IA (alternance)"
+    school     = "HETIC — Bachelor Data & IA / Machine Learning"
+    background = "DUT Génie Informatique — EST Meknès"
+    focus      = ["LLM locaux & fine-tuning", "RAG & agents", "MLOps / déploiement cloud"]
+    location   = "Paris, France 🇫🇷"
+    open_to    = "Opportunités Data / IA sur Paris"
+    languages  = ["Français", "Anglais", "Arabe", "Tamazight"]
+```
 
+- 🤖 En entreprise : je déploie des **modèles Llama fine-tunés en local** (Ollama + Google Cloud) pour que les données internes ne sortent jamais de l'entreprise.
+- 🔗 Je construis des **assistants RAG agentiques** avec LangChain / LangGraph, monitorés via LangSmith et déployés sur **Kubernetes (GKE)**.
+- ⚙️ J'automatise des process métier avec **n8n + LLM + FastAPI**.
+- 📫 Disponible pour échanger : **oulhamid.med@gmail.com**
 
+---
 
+## 🚀 Projets phares
 
-- 📚 Actuellement en formation **Data & IA / Machine Learning** à HETIC
-- 💼 Ouvert à une **alternance** en Data, IA ou Machine Learning
-- 🌱 En apprentissage continu sur les librairies et outils du Machine Learning
-- 📫 N'hésite pas à me contacter pour échanger !
+| Projet | Ce que ça fait | Stack |
+|---|---|---|
+| 🤖 **[rag-agent-assistant](https://github.com/oulhamidmed-design/rag-agent-assistant)** | Assistant RAG métier avec agent LangGraph auto-correctif sur documents internes | Llama 3.2 · Ollama · QLoRA · Chroma · FastAPI · Docker · K8s |
+| 🧾 **[ai-recruitment-automation](https://github.com/oulhamidmed-design/ai-recruitment-automation)** | Pipeline de tri de CV : extraction → analyse LLM → score hybride → base → email | n8n · PydanticAI · FastAPI · PostgreSQL · Docker Compose |
+| 🌡️ **[thermal-skin-pattern-detection](https://github.com/oulhamidmed-design/thermal-skin-pattern-detection)** | Détection de motifs cutanés sur images thermiques avec explicabilité Grad-CAM | OpenCV · PyTorch · Grad-CAM · FastAPI · AWS SageMaker |
+| 👕 **[Clothing-Image-Classification](https://github.com/oulhamidmed-design/Clothing-Image-Classification)** | Classification d'images de vêtements par réseau de neurones convolutif | Python · CNN · Deep Learning |
 
+---
 
+## 🛠️ Stack technique
 
+**IA / LLM**
+<p>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/Llama-0467DF?style=flat-square&logo=meta&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+</p>
+
+**Langages, data & back-end**
+
+[![Skills](https://skillicons.dev/icons?i=python,fastapi,postgres,mysql,linux,git,github&theme=dark)](https://skillicons.dev)
+
+**Cloud & MLOps**
+
+[![Skills](https://skillicons.dev/icons?i=docker,kubernetes,gcp,aws,githubactions&theme=dark)](https://skillicons.dev)
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/Dataiku-2AB1AC?style=flat-square&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+
+---
+
+## 🏅 Certifications
+
+- ☸️ **IBM** — Containers, Kubernetes and OpenShift
+- 🔁 **Dataiku** — MLOps Practitioner
+- 🧩 **Dataiku** — Advanced Designer
+- 🤖 **Dataiku** — Agent Builder
+
+---
+
+## 📊 Activité GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=oulhamidmed-design&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oulhamidmed-design&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=oulhamidmed-design&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+💡 *« Rendre l'IA utile, locale et maîtrisée par l'entreprise. »*
+
+</div>
